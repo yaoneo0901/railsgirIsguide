@@ -15,6 +15,9 @@ gem "sqlite3", "~> 2.10"
 # Use CarrierWave for file uploads
 gem "carrierwave"
 
+# Use MiniMagick for image processing
+gem "mini_magick"
+
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", "~> 7.2"
 
